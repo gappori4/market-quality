@@ -1,1 +1,1 @@
-See local file
+$(cat /tmp/supplement.json)

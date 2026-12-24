@@ -1,0 +1,2041 @@
+{
+  "meta": {
+    "fetched_at_utc": "2026-12-24T23:10:00Z",
+    "purpose": "sector ETF daily bars and major ETF closes confirmation for market quality"
+  },
+  "sector_etfs_daily_bars": {
+    "XLI": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 169.66,
+          "volume": 2826764,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 168.57,
+          "volume": 5839736,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 166.44,
+          "volume": 5746668,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 166.75,
+          "volume": 7258810,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 165.434957,
+          "volume": 10798451,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 163.102641,
+          "volume": 9046135,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 159.5942,
+          "volume": 11191989,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 158.667254,
+          "volume": 9730092,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 161.617534,
+          "volume": 8065493,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 162.993002,
+          "volume": 7587697,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 161.926516,
+          "volume": 13985892,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 168.026419,
+          "volume": 10098947,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 166.222363,
+          "volume": 6502566,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 166.361903,
+          "volume": 8726730,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 170.089622,
+          "volume": 8803667,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 171.734203,
+          "volume": 8327143,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 170.318866,
+          "volume": 5798445,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 169.461691,
+          "volume": 8368739,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 166.401772,
+          "volume": 8411952,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 165.016336,
+          "volume": 6784299,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 162.414907,
+          "volume": 13052827,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 161.079307,
+          "volume": 8057564,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 161.936483,
+          "volume": 9926107,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 155.856514,
+          "volume": 13435608,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 160.830128,
+          "volume": 11896132,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLF": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 56.1,
+          "volume": 12018740,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 55.52,
+          "volume": 21447756,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 55.25,
+          "volume": 24965166,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 54.95,
+          "volume": 37678045,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 54.697398,
+          "volume": 50291138,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 54.039953,
+          "volume": 45141067,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 52.964135,
+          "volume": 55871010,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 52.605529,
+          "volume": 79889780,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 53.452238,
+          "volume": 47983845,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 54.099721,
+          "volume": 41061489,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 54.458327,
+          "volume": 51018919,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 55.982403,
+          "volume": 43378027,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 56.151745,
+          "volume": 35477176,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 56.03221,
+          "volume": 28297254,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 56.231435,
+          "volume": 35367932,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 56.380855,
+          "volume": 38702746,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 56.988493,
+          "volume": 25292979,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 56.619925,
+          "volume": 27214760,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 56.649809,
+          "volume": 38834604,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 56.938686,
+          "volume": 21859025,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 56.291203,
+          "volume": 38669921,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 55.892752,
+          "volume": 39781170,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 55.434533,
+          "volume": 58938711,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 54.358714,
+          "volume": 81850242,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 55.364804,
+          "volume": 57990738,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLK": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 167.56,
+          "volume": 3610134,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 166.81,
+          "volume": 6665546,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 164.74,
+          "volume": 11253447,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 168.59,
+          "volume": 9862567,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 168.014474,
+          "volume": 14512275,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 165.228711,
+          "volume": 15271312,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 156.302287,
+          "volume": 14791987,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 151.769181,
+          "volume": 12019848,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 152.957374,
+          "volume": 11146348,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 155.833,
+          "volume": 13115878,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 153.96584,
+          "volume": 17635457,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 160.625711,
+          "volume": 12181381,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 159.307716,
+          "volume": 8287987,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 156.991239,
+          "volume": 12463669,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 160.565802,
+          "volume": 13985765,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 166.836266,
+          "volume": 12847724,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 163.820852,
+          "volume": 12853958,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 165.28862,
+          "volume": 14427260,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 161.604223,
+          "volume": 12514814,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 159.906805,
+          "volume": 7026162,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 155.553425,
+          "volume": 19722412,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 156.851451,
+          "volume": 17200023,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 162.133418,
+          "volume": 23809915,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 148.783721,
+          "volume": 36416058,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 160.445985,
+          "volume": 21065083,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLRE": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 45.17,
+          "volume": 3007486,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 44.64,
+          "volume": 5290222,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 44.24,
+          "volume": 4333666,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 43.94,
+          "volume": 6615943,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 43.873025,
+          "volume": 11549047,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 43.783892,
+          "volume": 7140061,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 43.33823,
+          "volume": 6743982,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 43.090639,
+          "volume": 6315753,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 43.12035,
+          "volume": 7046712,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 43.150061,
+          "volume": 8879067,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 42.951989,
+          "volume": 8111472,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 43.773989,
+          "volume": 7806115,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 43.645242,
+          "volume": 6309156,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 43.764085,
+          "volume": 7163471,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 43.932447,
+          "volume": 5319330,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 43.466977,
+          "volume": 5947171,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 43.367941,
+          "volume": 5565184,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 43.140157,
+          "volume": 10794672,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 43.268904,
+          "volume": 9190112,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 43.714567,
+          "volume": 4314480,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 43.437266,
+          "volume": 8423188,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 43.041121,
+          "volume": 8156811,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 42.486519,
+          "volume": 9999637,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 42.050759,
+          "volume": 10634216,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 42.466711,
+          "volume": 7928715,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLB": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 49.73,
+          "volume": 3982224,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 49.31,
+          "volume": 6598792,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 48.89,
+          "volume": 10137863,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 48.85,
+          "volume": 9214418,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 48.558842,
+          "volume": 15052194,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 48.072857,
+          "volume": 10960250,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 47.547199,
+          "volume": 13147306,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 47.606708,
+          "volume": 13640173,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 48.697695,
+          "volume": 11040951,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 49.451468,
+          "volume": 12168807,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 49.342369,
+          "volume": 20566310,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 51.355736,
+          "volume": 12406408,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 50.711062,
+          "volume": 14294087,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 51.296228,
+          "volume": 12187295,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 52.159099,
+          "volume": 11789727,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 51.772295,
+          "volume": 11380609,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 51.137539,
+          "volume": 9204214,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 51.276392,
+          "volume": 11122004,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 51.415244,
+          "volume": 9847393,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 51.722704,
+          "volume": 10545267,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 50.790406,
+          "volume": 14294944,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 49.758928,
+          "volume": 11003404,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 49.49114,
+          "volume": 12435397,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 47.943922,
+          "volume": 18563087,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 49.015073,
+          "volume": 14081958,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLE": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 62.08,
+          "volume": 10345279,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 61.54,
+          "volume": 21514677,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 61.45,
+          "volume": 33090933,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 60.55,
+          "volume": 31383222,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 59.651947,
+          "volume": 50207222,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 58.300962,
+          "volume": 29966439,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 56.810905,
+          "volume": 27837784,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 56.58243,
+          "volume": 49502997,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 57.89368,
+          "volume": 36272508,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 58.4301,
+          "volume": 60792833,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 61.380413,
+          "volume": 30830319,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 62.403586,
+          "volume": 23603027,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 62.244646,
+          "volume": 19557490,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 62.075773,
+          "volume": 24283984,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 62.492989,
+          "volume": 22792822,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 62.413519,
+          "volume": 22510989,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 63.21815,
+          "volume": 23964447,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 62.671796,
+          "volume": 26791813,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 61.807563,
+          "volume": 26346332,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 61.261209,
+          "volume": 20955861,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 60.496313,
+          "volume": 26534875,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 60.049296,
+          "volume": 28964436,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 59.47314,
+          "volume": 37465643,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 60.108898,
+          "volume": 47098203,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 60.486379,
+          "volume": 30905340,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLY": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 119.01,
+          "volume": 2779402,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 118.39,
+          "volume": 5310680,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 118.08,
+          "volume": 4337332,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 117.54,
+          "volume": 6083712,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 117.397768,
+          "volume": 11538710,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 115.093112,
+          "volume": 7258094,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 113.067809,
+          "volume": 7861059,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 113.397045,
+          "volume": 6020136,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 115.16295,
+          "volume": 5959223,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 115.00332,
+          "volume": 7609867,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 114.095426,
+          "volume": 8603065,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 116.439989,
+          "volume": 7702534,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 116.918878,
+          "volume": 7570874,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 117.058555,
+          "volume": 9221715,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 119.672493,
+          "volume": 6571027,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 120.490596,
+          "volume": 6237396,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 121.079231,
+          "volume": 4769508,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 121.129115,
+          "volume": 14367965,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 120.011707,
+          "volume": 6297087,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 119.692447,
+          "volume": 5501615,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 117.218184,
+          "volume": 8579628,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 117.447652,
+          "volume": 7428693,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 116.65948,
+          "volume": 11629744,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 112.199821,
+          "volume": 12644349,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 115.611909,
+          "volume": 11725153,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLC": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 118.03,
+          "volume": 3155207,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 116.62,
+          "volume": 4492532,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 116.23,
+          "volume": 5007826,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 115.23,
+          "volume": 10441694,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 113.621,
+          "volume": 6408370,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 110.760291,
+          "volume": 7619451,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 108.447801,
+          "volume": 7511360,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 107.660358,
+          "volume": 4836543,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 108.497639,
+          "volume": 5957544,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 110.620744,
+          "volume": 10164913,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 109.175438,
+          "volume": 6607152,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 110.979578,
+          "volume": 6601200,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 111.408186,
+          "volume": 7424451,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 109.554207,
+          "volume": 7686743,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 107.680293,
+          "volume": 5795106,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 108.278351,
+          "volume": 4186406,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 110.212071,
+          "volume": 3899465,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 110.531035,
+          "volume": 7914735,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 108.906312,
+          "volume": 5063705,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 107.132074,
+          "volume": 2789297,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 105.038872,
+          "volume": 5585657,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 104.111882,
+          "volume": 7234544,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 103.264634,
+          "volume": 8823380,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 99.70619,
+          "volume": 9948258,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 102.427353,
+          "volume": 9843419,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLU": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 43.69,
+          "volume": 6449502,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 43.35,
+          "volume": 12433351,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 43.09,
+          "volume": 15080742,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 42.84,
+          "volume": 15448881,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 42.619971,
+          "volume": 23692538,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 42.372007,
+          "volume": 24955899,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 41.618198,
+          "volume": 22451667,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 41.548769,
+          "volume": 27881357,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 41.806651,
+          "volume": 30215116,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 41.46942,
+          "volume": 27345205,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 42.530704,
+          "volume": 24583233,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 43.363862,
+          "volume": 21270584,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 43.363862,
+          "volume": 26267678,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 43.800277,
+          "volume": 18004542,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 44.048241,
+          "volume": 19038527,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 44.286286,
+          "volume": 23449043,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 44.137508,
+          "volume": 24111186,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 43.532477,
+          "volume": 17712103,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 43.205165,
+          "volume": 16349052,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 43.37378,
+          "volume": 13886776,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 43.254758,
+          "volume": 21655773,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 43.046468,
+          "volume": 20358222,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 42.96712,
+          "volume": 36980718,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 42.342252,
+          "volume": 30254650,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 42.659645,
+          "volume": 33905981,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLP": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 89.01,
+          "volume": 4363834,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 88.37,
+          "volume": 7524973,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 87.96,
+          "volume": 11446648,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 87.26,
+          "volume": 16222243,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 88.248763,
+          "volume": 23638985,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 87.139961,
+          "volume": 13722191,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 86.84296,
+          "volume": 18936803,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 87.021161,
+          "volume": 17390609,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 88.159663,
+          "volume": 12989187,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 88.387363,
+          "volume": 15271922,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 89.011064,
+          "volume": 22840190,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 90.476267,
+          "volume": 15851058,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 91.060368,
+          "volume": 10336144,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 91.525669,
+          "volume": 12008901,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 91.693969,
+          "volume": 15074806,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 90.783168,
+          "volume": 16378313,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 90.753468,
+          "volume": 18175688,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 89.614966,
+          "volume": 21697214,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 90.298067,
+          "volume": 19192816,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 91.753369,
+          "volume": 12214847,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 91.377169,
+          "volume": 23074942,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 90.961368,
+          "volume": 21693473,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 89.476365,
+          "volume": 25357394,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 89.555565,
+          "volume": 34386646,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 88.961564,
+          "volume": 27234184,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    },
+    "XLV": {
+      "bars_count": 25,
+      "latest_confirmed_date": "2026-12-24",
+      "bars": [
+        {
+          "date": "2026-12-24",
+          "close": 181.48,
+          "volume": 3405934,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-23",
+          "close": 179.76,
+          "volume": 6815532,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-22",
+          "close": 178.54,
+          "volume": 8750602,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-21",
+          "close": 178.06,
+          "volume": 9251288,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-18",
+          "close": 177.325578,
+          "volume": 14544714,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-17",
+          "close": 177.086541,
+          "volume": 11365360,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-16",
+          "close": 175.6324,
+          "volume": 13857223,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-15",
+          "close": 175.184205,
+          "volume": 14724057,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-14",
+          "close": 177.684133,
+          "volume": 12488909,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-11",
+          "close": 178.73988,
+          "volume": 10325768,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-10",
+          "close": 178.919158,
+          "volume": 9511751,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-09",
+          "close": 183.072425,
+          "volume": 9985788,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-08",
+          "close": 184.357248,
+          "volume": 10126687,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-07",
+          "close": 184.596285,
+          "volume": 11420206,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-04",
+          "close": 184.636125,
+          "volume": 10880498,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-03",
+          "close": 181.787601,
+          "volume": 10810306,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-02",
+          "close": 183.102304,
+          "volume": 12367568,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-12-01",
+          "close": 180.064543,
+          "volume": 15048552,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-30",
+          "close": 182.564471,
+          "volume": 10989550,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-27",
+          "close": 183.46086,
+          "volume": 5295261,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-25",
+          "close": 182.942946,
+          "volume": 15520877,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-24",
+          "close": 183.978773,
+          "volume": 13817894,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-23",
+          "close": 178.70004,
+          "volume": 13361599,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-20",
+          "close": 176.528788,
+          "volume": 18078474,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        },
+        {
+          "date": "2026-11-19",
+          "close": 176.747905,
+          "volume": 18717311,
+          "adjusted": "UNKNOWN",
+          "source": "webull___get_stock_bars (D, RTH, real_time_required=false)"
+        }
+      ]
+    }
+  },
+  "etf7_close_confirmations": {
+    "SPY": {
+      "regular_session_close": 740.23,
+      "target_date": "2026-12-24",
+      "source_item": "close"
+    },
+    "QQQ": {
+      "regular_session_close": 680.84,
+      "target_date": "2026-12-24",
+      "source_item": "close"
+    },
+    "DIA": {
+      "regular_session_close": 504.53,
+      "target_date": "2026-12-24",
+      "source_item": "close"
+    },
+    "IWM": {
+      "regular_session_close": 268.07,
+      "target_date": "2026-12-24",
+      "source_item": "close"
+    },
+    "SOXX": {
+      "regular_session_close": 141.76,
+      "target_date": "2026-12-24",
+      "source_item": "close"
+    },
+    "USO": {
+      "regular_session_close": 136.02,
+      "target_date": "2026-12-24",
+      "source_item": "close"
+    },
+    "GLD": {
+      "regular_session_close": 332.44,
+      "target_date": "2026-12-24",
+      "source_item": "close"
+    }
+  },
+  "vix_detailed": {
+    "value": 14.82,
+    "target_date": "2026-12-24",
+    "source": "webull___get_stock_snapshot and confirmed sources (CBOE, etc.)"
+  }
+}
